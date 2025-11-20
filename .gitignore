@@ -1,0 +1,83 @@
+# Arquivos Sensíveis - NUNCA commitar!
+.env
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+*.p12
+*.pfx
+*password*
+*secret*
+*credentials*
+*token*
+
+# Backups Locais
+*.backup
+*.bak
+*.old
+.dotfiles_backup_*/
+backup_*/
+.backup/
+
+# Logs
+*.log
+logs/
+*.err
+
+# Cache e Temporários
+*.cache
+*.tmp
+.cache/
+.tmp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environments Python
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.yarn/
+.npm/
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Sistema Operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# SSH (manter apenas exemplos)
+ssh/id_*
+!ssh/config.example
+
+# Dados Pessoais
+# Adicione aqui arquivos específicos que você não quer commitar

@@ -1,0 +1,134 @@
+[user]
+	name = imagalhaess
+	email = magalhaes569@gmail.com
+
+[core]
+	editor = code --wait
+	autocrlf = input
+	excludesfile = ~/.gitignore_global
+	pager = less -FRX
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = true
+
+[push]
+	default = current
+	followTags = true
+
+[fetch]
+	prune = true
+	pruneTags = true
+
+[rebase]
+	autoStash = true
+
+[merge]
+	conflictStyle = diff3
+	tool = vscode
+
+[mergetool "vscode"]
+	cmd = code --wait $MERGED
+
+[diff]
+	tool = vscode
+	colorMoved = zebra
+
+[difftool "vscode"]
+	cmd = code --wait --diff $LOCAL $REMOTE
+
+[color]
+	ui = auto
+	branch = auto
+	diff = auto
+	status = auto
+
+[color "branch"]
+	current = yellow bold
+	local = green bold
+	remote = cyan bold
+
+[color "diff"]
+	meta = yellow bold
+	frag = magenta bold
+	old = red bold
+	new = green bold
+	whitespace = red reverse
+
+[color "status"]
+	added = green bold
+	changed = yellow bold
+	untracked = red bold
+
+[alias]
+	# Basic shortcuts
+	st = status
+	co = checkout
+	br = branch
+	ci = commit
+	unstage = reset HEAD --
+
+	# Logs
+	lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+	lga = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --all
+	lol = log --oneline --graph --decorate
+	lola = log --oneline --graph --decorate --all
+	last = log -1 HEAD --stat
+	today = log --since=midnight --author='imagalhaess' --oneline
+
+	# Diffs
+	df = diff
+	dfs = diff --staged
+	dfw = diff --word-diff
+
+	# Stash
+	sl = stash list
+	ss = stash save
+	sp = stash pop
+	sa = stash apply
+
+	# Branch management
+	brd = branch -d
+	brD = branch -D
+	bra = branch -a
+	brr = branch -r
+
+	# Quick commit
+	c = commit -m
+	ca = commit -am
+	amend = commit --amend --no-edit
+	undo = reset --soft HEAD~1
+
+	# Push/Pull
+	p = push
+	pl = pull
+	pf = push --force-with-lease
+	pu = push -u origin HEAD
+
+	# Remote
+	rv = remote -v
+	ra = remote add
+	rr = remote rm
+
+	# Clean
+	cleanup = !git branch --merged | grep -v '\\*\\|main\\|master\\|develop' | xargs -n 1 git branch -d
+
+	# Info
+	contributors = shortlog -sn
+	whoami = config user.name
+	aliases = config --get-regexp alias
+
+	# Find
+	find = log --all --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%ci) %C(bold blue)<%an>%Creset' --abbrev-commit --grep
+
+[commit]
+	template = ~/.gitmessage
+	verbose = true
+
+[help]
+	autocorrect = 1
+
+[credential]
+	helper = cache --timeout=3600

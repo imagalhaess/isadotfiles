@@ -1,0 +1,42 @@
+# <type>: <subject> (max 50 chars)
+#
+# <body> (optional, wrap at 72 chars)
+#
+# <footer> (optional)
+#
+# ═══════════════════════════════════════════════════════════════
+# COMMIT MESSAGE GUIDELINES
+# ═══════════════════════════════════════════════════════════════
+#
+# Types:
+#   feat:     New feature
+#   fix:      Bug fix
+#   docs:     Documentation changes
+#   style:    Code style changes (formatting, etc)
+#   refactor: Code refactoring
+#   perf:     Performance improvements
+#   test:     Adding or updating tests
+#   build:    Build system changes
+#   ci:       CI configuration changes
+#   chore:    Other changes (dependencies, etc)
+#   revert:   Revert a previous commit
+#
+# Examples:
+#   feat: add user authentication
+#   fix: resolve login redirect issue
+#   docs: update API documentation
+#   refactor: simplify user model
+#   test: add tests for payment flow
+#
+# Rules:
+#   - Use imperative mood ("add" not "added")
+#   - Don't capitalize first letter
+#   - No period at the end
+#   - Separate subject from body with blank line
+#   - Use body to explain what and why, not how
+#
+# Breaking changes:
+#   - Add "BREAKING CHANGE:" in body or footer
+#   - Or add "!" after type: "feat!: remove support for X"
+#
+# ═══════════════════════════════════════════════════════════════

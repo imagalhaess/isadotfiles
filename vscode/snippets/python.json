@@ -1,0 +1,198 @@
+{
+  "Django View Function": {
+    "prefix": "djview",
+    "body": [
+      "def ${1:view_name}(request):",
+      "    \"\"\"${2:View description}\"\"\"",
+      "    context = {",
+      "        $3",
+      "    }",
+      "    return render(request, '${4:template.html}', context)",
+      "$0"
+    ],
+    "description": "Django function-based view"
+  },
+
+  "Django Class-Based View": {
+    "prefix": "djcbv",
+    "body": [
+      "class ${1:ViewName}(${2:View}):",
+      "    \"\"\"${3:View description}\"\"\"",
+      "    ",
+      "    def get(self, request, *args, **kwargs):",
+      "        context = {",
+      "            $4",
+      "        }",
+      "        return render(request, '${5:template.html}', context)",
+      "$0"
+    ],
+    "description": "Django class-based view"
+  },
+
+  "Django Model": {
+    "prefix": "djmodel",
+    "body": [
+      "class ${1:ModelName}(models.Model):",
+      "    \"\"\"${2:Model description}\"\"\"",
+      "    ",
+      "    ${3:field_name} = models.${4:CharField}(${5:max_length=255})",
+      "    created_at = models.DateTimeField(auto_now_add=True)",
+      "    updated_at = models.DateTimeField(auto_now=True)",
+      "    ",
+      "    class Meta:",
+      "        verbose_name = '${6:$1}'",
+      "        verbose_name_plural = '${7:$1s}'",
+      "        ordering = ['-created_at']",
+      "    ",
+      "    def __str__(self):",
+      "        return self.${8:field_name}",
+      "$0"
+    ],
+    "description": "Django model"
+  },
+
+  "Django ModelSerializer": {
+    "prefix": "djserializer",
+    "body": [
+      "class ${1:SerializerName}(serializers.ModelSerializer):",
+      "    \"\"\"${2:Serializer description}\"\"\"",
+      "    ",
+      "    class Meta:",
+      "        model = ${3:Model}",
+      "        fields = ${4:['__all__']}",
+      "$0"
+    ],
+    "description": "Django REST Framework ModelSerializer"
+  },
+
+  "Django ViewSet": {
+    "prefix": "djviewset",
+    "body": [
+      "class ${1:ViewSetName}(viewsets.ModelViewSet):",
+      "    \"\"\"${2:ViewSet description}\"\"\"",
+      "    ",
+      "    queryset = ${3:Model}.objects.all()",
+      "    serializer_class = ${4:Serializer}",
+      "    permission_classes = [${5:permissions.IsAuthenticated}]",
+      "$0"
+    ],
+    "description": "Django REST Framework ViewSet"
+  },
+
+  "Django URL Pattern": {
+    "prefix": "djurl",
+    "body": [
+      "path('${1:route}/', ${2:view_name}, name='${3:url_name}'),"
+    ],
+    "description": "Django URL pattern"
+  },
+
+  "Django Test Case": {
+    "prefix": "djtest",
+    "body": [
+      "class ${1:TestClassName}(TestCase):",
+      "    \"\"\"${2:Test description}\"\"\"",
+      "    ",
+      "    def setUp(self):",
+      "        \"\"\"Set up test data\"\"\"",
+      "        $3",
+      "    ",
+      "    def test_${4:test_name}(self):",
+      "        \"\"\"Test ${5:description}\"\"\"",
+      "        $6",
+      "        self.assertEqual(${7:expected}, ${8:actual})",
+      "$0"
+    ],
+    "description": "Django test case"
+  },
+
+  "Python Main": {
+    "prefix": "main",
+    "body": [
+      "def main():",
+      "    \"\"\"${1:Main function}\"\"\"",
+      "    $2",
+      "",
+      "",
+      "if __name__ == '__main__':",
+      "    main()",
+      "$0"
+    ],
+    "description": "Python main function"
+  },
+
+  "Python Class": {
+    "prefix": "class",
+    "body": [
+      "class ${1:ClassName}:",
+      "    \"\"\"${2:Class description}\"\"\"",
+      "    ",
+      "    def __init__(self, ${3:args}):",
+      "        \"\"\"Initialize ${1:ClassName}\"\"\"",
+      "        $4",
+      "    ",
+      "    def ${5:method_name}(self):",
+      "        \"\"\"${6:Method description}\"\"\"",
+      "        $0"
+    ],
+    "description": "Python class"
+  },
+
+  "Python Docstring": {
+    "prefix": "docs",
+    "body": [
+      "\"\"\"",
+      "${1:Brief description}",
+      "",
+      "Args:",
+      "    ${2:param_name} (${3:type}): ${4:description}",
+      "",
+      "Returns:",
+      "    ${5:type}: ${6:description}",
+      "",
+      "Raises:",
+      "    ${7:ExceptionType}: ${8:description}",
+      "\"\"\"",
+      "$0"
+    ],
+    "description": "Python docstring (Google style)"
+  },
+
+  "Try Except": {
+    "prefix": "tryexcept",
+    "body": [
+      "try:",
+      "    $1",
+      "except ${2:Exception} as e:",
+      "    ${3:print(f'Error: {e}')}",
+      "$0"
+    ],
+    "description": "Try except block"
+  },
+
+  "Async Function": {
+    "prefix": "async",
+    "body": [
+      "async def ${1:function_name}(${2:args}):",
+      "    \"\"\"${3:Async function description}\"\"\"",
+      "    $0"
+    ],
+    "description": "Async function"
+  },
+
+  "List Comprehension": {
+    "prefix": "lc",
+    "body": [
+      "${1:result} = [${2:item} for ${3:item} in ${4:iterable} if ${5:condition}]"
+    ],
+    "description": "List comprehension"
+  },
+
+  "Dict Comprehension": {
+    "prefix": "dc",
+    "body": [
+      "${1:result} = {${2:key}: ${3:value} for ${4:item} in ${5:iterable} if ${6:condition}}"
+    ],
+    "description": "Dictionary comprehension"
+  }
+}

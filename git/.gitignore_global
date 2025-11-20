@@ -1,0 +1,186 @@
+# Global gitignore - applies to all repositories
+
+# ═══════════════════════════════════════════════════════════════
+# OS FILES
+# ═══════════════════════════════════════════════════════════════
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ═══════════════════════════════════════════════════════════════
+# EDITORS & IDEs
+# ═══════════════════════════════════════════════════════════════
+
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+# Vim
+*.swp
+*.swo
+*.swn
+.*.sw[a-p]
+*~
+Session.vim
+
+# Emacs
+*~
+\#*\#
+.\#*
+.projectile
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+.sublime/
+
+# ═══════════════════════════════════════════════════════════════
+# LANGUAGES
+# ═══════════════════════════════════════════════════════════════
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+.npm/
+.eslintcache
+.node_repl_history
+*.tgz
+.yarn-integrity
+.next/
+out/
+dist/
+
+# ═══════════════════════════════════════════════════════════════
+# DATABASES
+# ═══════════════════════════════════════════════════════════════
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ═══════════════════════════════════════════════════════════════
+# LOGS
+# ═══════════════════════════════════════════════════════════════
+
+*.log
+logs/
+*.out
+*.err
+
+# ═══════════════════════════════════════════════════════════════
+# TEMP FILES
+# ═══════════════════════════════════════════════════════════════
+
+*.tmp
+*.temp
+*.cache
+.cache/
+tmp/
+temp/
+
+# ═══════════════════════════════════════════════════════════════
+# SECRETS & CREDENTIALS
+# ═══════════════════════════════════════════════════════════════
+
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+secrets.json
+*_rsa
+*_rsa.pub
+*.p12
+*.pfx
+
+# ═══════════════════════════════════════════════════════════════
+# MISC
+# ═══════════════════════════════════════════════════════════════
+
+# Backups
+*.bak
+*.backup
+*.old
+
+# Compressed
+*.zip
+*.tar.gz
+*.rar
+*.7z

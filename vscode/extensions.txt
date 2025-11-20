@@ -1,0 +1,70 @@
+# VSCode Extensions - Python/Django Development
+# Install with: cat extensions.txt | xargs -L 1 code --install-extension
+
+# AI & Productivity
+anthropic.claude-code
+github.copilot
+github.copilot-chat
+
+# Python
+ms-python.python
+ms-python.vscode-pylance
+ms-python.black-formatter
+charliermarsh.ruff
+ms-python.isort
+njpwerner.autodocstring
+donjayamanne.python-environment-manager
+
+# Django
+batisteo.vscode-django
+thebarkman.vscode-djaneiro
+
+# Docker
+ms-azuretools.vscode-docker
+ms-vscode-remote.remote-containers
+
+# Git
+eamodio.gitlens
+mhutchie.git-graph
+donjayamanne.githistory
+
+# Database
+mtxr.sqltools
+cweijan.vscode-database-client2
+
+# Web Development
+dbaeumer.vscode-eslint
+esbenp.prettier-vscode
+bradlc.vscode-tailwindcss
+formulahendry.auto-rename-tag
+formulahendry.auto-close-tag
+
+# Markdown
+yzhang.markdown-all-in-one
+davidanson.vscode-markdownlint
+
+# Utilities
+editorconfig.editorconfig
+christian-kohler.path-intellisense
+visualstudioexptteam.vscodeintellicode
+streetsidesoftware.code-spell-checker
+gruntfuggly.todo-tree
+aaron-bond.better-comments
+pkief.material-icon-theme
+zhuangtongfa.material-theme
+
+# Testing
+littlefoxteam.vscode-python-test-adapter
+hbenl.vscode-test-explorer
+
+# REST API
+humao.rest-client
+
+# YAML
+redhat.vscode-yaml
+
+# Environment Files
+mikestead.dotenv
+
+# Live Share (for pair programming)
+ms-vsliveshare.vsliveshare

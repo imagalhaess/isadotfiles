@@ -1,0 +1,50 @@
+# .clignore - Ignorar arquivos para Claude Code
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+*.cache
+
+# Builds
+build/
+dist/
+*.egg-info/
+
+# Large directories
+.git/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
